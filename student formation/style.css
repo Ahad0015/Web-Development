@@ -1,0 +1,34 @@
+:root{--bg:#f4f6fb;--card:#fff;--text:#1c2333;--muted:#667085;--line:#e3e7ef;--accent:#4f46e5;--ok:#16a34a;--star:#d97706;--bad:#dc2626;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141c;--card:#1c202c;--text:#e8ebf4;--muted:#98a2b3;--line:#2c3244;--accent:#818cf8;--ok:#4ade80;--star:#fbbf24;--bad:#f87171}}
+:root[data-theme="dark"]{--bg:#12141c;--card:#1c202c;--text:#e8ebf4;--muted:#98a2b3;--line:#2c3244;--accent:#818cf8;--ok:#4ade80;--star:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;margin:8px 0 4px}
+p.sub{color:var(--muted);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+label{font-size:.85rem;color:var(--muted);display:block;margin-bottom:4px}
+input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-size:1rem}
+input:focus{outline:2px solid var(--accent);border-color:transparent}
+.row{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.row>div{flex:1;min-width:120px}
+button{border:0;border-radius:10px;padding:10px 16px;font-size:1rem;cursor:pointer;background:var(--accent);color:#fff;font-weight:600}
+button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+button.x{background:transparent;color:var(--bad);padding:4px 10px}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);font-size:.95rem}
+th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase}
+.err{color:var(--bad);font-size:.9rem;min-height:1.2em;margin-top:8px}
+.actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.stat{background:var(--bg);border-radius:10px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.badge{display:inline-block;padding:3px 12px;border-radius:99px;font-weight:700;font-size:.9rem}
+.Excellent{background:color-mix(in srgb,var(--star) 18%,transparent);color:var(--star)}
+.Pass{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.Fail{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.hide{display:none}
+.muted{color:var(--muted)}

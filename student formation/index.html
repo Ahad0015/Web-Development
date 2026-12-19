@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Management</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🎓 Student Management</h1>
+  <p class="sub">Enter a name, add courses with marks, then calculate the result.</p>
+
+  <div class="card">
+    <label for="name">Student name</label>
+    <input id="name" placeholder="e.g. Abel Tesfaye" autocomplete="off">
+
+    <div class="row" style="margin-top:14px">
+      <div style="flex:2"><label for="course">Course</label><input id="course" placeholder="e.g. English"></div>
+      <div><label for="mark">Mark (0–100)</label><input id="mark" type="number" min="0" max="100" placeholder="45"></div>
+      <button id="add" type="button">+ Add</button>
+    </div>
+    <div class="err" id="err"></div>
+
+    <div class="table">
+      <table id="ctable" class="hide">
+        <thead><tr><th>Course</th><th>Mark</th><th>Status</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="actions">
+      <button id="calc" type="button">Calculate result</button>
+      <button id="reset" class="ghost" type="button">Clear</button>
+    </div>
+  </div>
+
+  <div class="card hide" id="result">
+    <h2 style="margin:0" id="rname"></h2>
+    <div class="stats">
+      <div class="stat"><span class="muted">Total</span><b id="rtotal"></b></div>
+      <div class="stat"><span class="muted">Average</span><b id="ravg"></b></div>
+      <div class="stat"><span class="muted">Result</span><b><span id="rres" class="badge"></span></b></div>
+    </div>
+    <button id="save" type="button">Save student</button>
+  </div>
+
+  <div class="card">
+    <h2 style="margin:0 0 4px;font-size:1.15rem">Saved students</h2>
+    <div class="table">
+      <table><thead><tr><th>Name</th><th>Courses</th><th>Total</th><th>Avg</th><th>Result</th><th></th></tr></thead>
+      <tbody id="students"></tbody></table>
+    </div>
+    <p class="muted" id="empty">No students saved yet.</p>
+  </div>
+  <p class="muted" style="font-size:.85rem">Grading: average 80+ = Excellent · 50–79 = Pass · below 50 = Fail. Each course passes at 50.</p>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
